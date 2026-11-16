@@ -2,36 +2,36 @@
 
 A curated, always-current list of **B2B SaaS products that expose an agent-callable MCP server** — grouped by category, each linking to its continuously-verified listing.
 
-**Auto-synced from [Revuo](https://www.revuo.ai) · last updated 2026-11-09.**
+**Auto-synced from [Revuo](https://www.revuo.ai) · last updated 2026-11-16.**
 
-199 products across 22 categories · 31 with a verified vendor claim. This file is generated from Revuo's public directory API — to refresh it, run `node generate.mjs`.
+194 products across 22 categories · 27 with a verified vendor claim. This file is generated from Revuo's public directory API — to refresh it, run `node generate.mjs`.
 
 > Why this exists: general `awesome-mcp-servers` lists catalogue OSS and dev-tool servers. This one tracks **commercial B2B SaaS** with MCP endpoints — what an agent builder or procurement researcher actually searches for. Listings are neutral and complete: competitors and vendor-operated products alike, ranked only by verified signals (claim status, then tool count). The linked Revuo page is the citable source of truth for each — capabilities, access model, and any operator affiliation.
 
 ## Contents
 
-- [MCP Servers](#mcp-servers) (63)
-- [B2B SaaS Directories](#b2b-saas-directories) (16)
-- [Headerhunter CRM Software](#headerhunter-crm-software) (13)
+- [MCP Servers](#mcp-servers) (58)
+- [B2B SaaS Directories](#b2b-saas-directories) (19)
 - [Billing & Invoicing](#billing-invoicing) (12)
-- [SSO Auth Bridges](#sso-auth-bridges) (12)
-- [Coding Agent Remotes](#coding-agent-remotes) (11)
+- [Headhunter CRM Software](#headhunter-crm-software) (12)
+- [Coding Agent Remotes](#coding-agent-remotes) (10)
+- [SSO Auth Bridges](#sso-auth-bridges) (10)
 - [AEO/GEO/LLM Monitoring](#aeogeollm-monitoring) (9)
+- [AI Agent Orchestration](#ai-agent-orchestration) (8)
 - [OpenClaw Hosting Services](#openclaw-hosting-services) (8)
-- [AI Agent Orchestration](#ai-agent-orchestration) (7)
-- [AI Software Delivery (AI-SDLC)](#ai-software-delivery-ai-sdlc) (7)
-- [Tender Management](#tender-management) (7)
+- [Cloud & Infrastructure](#cloud-infrastructure) (7)
+- [AI Software Delivery (AI-SDLC)](#ai-software-delivery-ai-sdlc) (6)
+- [Finance & Payments](#finance-payments) (6)
 - [AI Blog Writer](#ai-blog-writer) (5)
-- [Cloud & Infrastructure](#cloud-infrastructure) (5)
-- [Finance & Payments](#finance-payments) (5)
+- [Tender Management](#tender-management) (5)
 - [AI Photo and Video](#ai-photo-and-video) (3)
-- [Communication & Collaboration](#communication-collaboration) (3)
+- [Employee Experience](#employee-experience) (3)
 - [Security & Auth](#security-auth) (3)
 - [Uncategorized](#uncategorized) (3)
+- [Communication & Collaboration](#communication-collaboration) (2)
 - [Email Authentication Platform](#email-authentication-platform) (2)
-- [Employee Experience](#employee-experience) (2)
 - [PIM/PXM Software](#pimpxm-software) (2)
-- [Productivity & Business](#productivity-business) (1)
+- [Web & Search](#web-search) (1)
 
 ## MCP Servers
 
@@ -52,22 +52,16 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[AgentMail](https://www.revuo.ai/category/mcp-servers/agentmail)** — Give your AI assistant a real email inbox on your own domain. Read, search, send and reply to email from Claude or any MCP client, with mailboxes hosted by Faivelo. Works with unlimited mailboxes, so each agent or role (support@, sales@, agent@) can have its own address. Setup handles DNS for you: connect a domain and MX, SPF, DKIM and DMARC are configured automatically. Learn more at https://faivelo.com/ · `23 tools` · remote
 - **[Instagram](https://www.revuo.ai/category/mcp-servers/instagram)** — MCP server for Instagram Graph API — publish photos, reels, carousels, and stories, manage comments, view insights, and search hashtags through 25 tools. ## Features - Publish photos, carousels (2-10 items), reels, and stories - 2-step publishing handled automatically (create container then publish) - Comment management and moderation (reply, hide, delete, list replies) - Account and media insights analytics - Hashtag research (search, recent media, top media) - Business Discovery — look up other Business/Creator accounts - Content publishing rate limit check (50 posts/day) - Tagged and mentioned media tracking ## 25 Tools \*\*Account (3)\*\*: Get account info, account insights (impressions/reach/followers), list media posts \*\*Publishing (4)\*\*: Publish photo, carousel (2-10 items), reel (video), story (24h) \*\*Media (3)\*\*: Get media details, media insights, carousel children \*\*Comments (6)\*\*: List comments, get comment, reply, delete, hide/unhide, list replies \*\*Discovery (1)\*\*: Look up · `22 tools` · remote
 - **[Math](https://www.revuo.ai/category/mcp-servers/ethanhenrickson)** — Enable your LLMs to perform accurate numerical calculations with a simple API. Leverage basic arithmetic and statistical functions to enhance your applications. Simplify complex mathematical tasks effortlessly and improve your model's capabilities. · `22 tools` · remote
-- **[ai.mcpanalytics/analytics](https://www.revuo.ai/category/mcp-servers/embeddedlayers)** — Statistical analysis platform — upload CSV or connect GA4/GSC, run 77+ validated R-based analysis  modules (regression, ML, time series, churn prediction, marketing attribution, RFM segmentation). Interactive HTML reports with AI insights and PDF export. Pay per report, no subscription. · `19 tools` · remote
 - **[ai.explorium/mcp-explorium](https://www.revuo.ai/category/mcp-servers/explorium-ai)** — Power your chat with B2B data to create lead lists, research companies, personalize your outreach, and more. Search any company or professional to access emails, phone numbers, roles, growth signals, tech stack details, business events, website changes, and more. · `14 tools` · remote
 - **[AI Research Assistant](https://www.revuo.ai/category/mcp-servers/hamid-vakilzadeh)** — The server provides immediate access to millions of academic papers through Semantic Scholar and arXiv, enabling AI-powered research with comprehensive search, citation analysis, and full-text PDF extraction from multiple sources (arXiv and Wiley open-access).  - No API key is required. · `12 tools` · remote
-- **[Clinical Trials Data](https://www.revuo.ai/category/mcp-servers/plainyogurt21)** — Provide structured access to ClinicalTrials.gov data for searching, retrieving, and analyzing clinical trial information. Enable multi-parameter searches, detailed trial retrievals, and statistical analyses to support medical research and healthcare decision-making. Deliver robust error handling and flexible field selection to optimize data responses. · `12 tools` · remote
-- **[WebSim Explorer](https://www.revuo.ai/category/mcp-servers/gigachadtrey)** — Discover WebSim projects, creators, and trending content with powerful search and filters. Inspect project details, screenshots, comments, and engagement stats to guide research and curation. Track user profiles and activity to surface influential creators and relevant assets. · `11 tools` · remote
 - **[Vibe Marketing MCP (HyperFeed.ai)](https://www.revuo.ai/category/mcp-servers/synthetic-ci)** — An MCP server designed for AI-powered marketing and social media content creation. This service provides tools, templates, and frameworks to help create engaging content across top social media platforms. · `10 tools` · remote
-- **[macrostrat](https://www.revuo.ai/category/mcp-servers/blake365)** — Explore global geologic data to answer questions about bedrock, formations, ages, and stratigraphy. Retrieve units, columns, minerals, timescales, and definitions for any location to build accurate geological context. Generate geology map tiles for quick visualization of areas of interest. · `8 tools` · remote
 - **[Greeting & Utilities](https://www.revuo.ai/category/mcp-servers/devbrother2024)** — Send friendly greetings in multiple languages, run quick calculations, and get the current time for any timezone. Generate images from text prompts to visualize ideas. Boost development with a ready-made code review prompt. · `7 tools` · remote
 - **[grokipedia](https://www.revuo.ai/category/mcp-servers/skymoore)** — Search and retrieve Grokipedia articles with filters, full content, and citations. Explore related pages and extract sections to quickly gather relevant knowledge. Run guided workflows to research topics, find sources, and compare subjects. · `7 tools` · remote
 - **[Polymarket](https://www.revuo.ai/category/mcp-servers/aryankeluskar)** — Discover and filter Polymarket prediction markets and events by tags, volume, liquidity, and activity. Analyze individual markets with probabilities, market health, and recent trade insights to inform decisions. Track trends across categories to spot opportunities and compare sentiment over time. · `7 tools` · remote
 - **[Reddit](https://www.revuo.ai/category/mcp-servers/reddit)** — A read-only Reddit API and MCP server built for AI agents, coding assistants, and automation — search, monitor, and analyze real Reddit data without dealing with Reddit's own rate limits or app-approval process. \*\*What it does:\*\* - \*\*Search posts & comments\*\* — by subreddit, author, or keyword, with exact-phrase filtering - \*\*Full comment trees\*\* — real nested replies and accurate counts, including fresh posts Reddit itself hides scores for - \*\*Subreddit lookup\*\* — search by name, fetch posting rules before you post or recommend posting - \*\*User profiles\*\* — karma, post/comment counts, activity history Full endpoint docs and OpenAPI spec: https://threadsnoop.com/docs · `7 tools` · remote
 - **[Saju Insights](https://www.revuo.ai/category/mcp-servers/hjsh200219)** — Discover personalized Four Pillars (Saju) readings, from daily to yearly fortunes and 10-year luck cycles, based on your birth data. Check relationship compatibility and receive Yongshin-driven guidance with practical tips on colors, directions, and careers. Convert between lunar and solar calendars and tailor interpretations across different schools. · `7 tools` · remote
 - **[youtube](https://www.revuo.ai/category/mcp-servers/sfiorini)** — Search and browse videos, channels, and playlists to fetch titles, descriptions, stats, and durations. Retrieve multilingual, timestamped transcripts and search within captions for precise context. Surface channel and playlist insights quickly by listing items and details. · `7 tools` · remote
-- **[Ziwei & Bazi Astrology](https://www.revuo.ai/category/mcp-servers/spyfree)** — Generate Ziwei Doushu and Bazi charts with insights into palaces, stars, and the five elements. Explore fortunes across decades, years, months, days, and hours to time decisions and plan ahead. Compare available astrology systems and analyze elemental strengths, balance, and gaps. · `7 tools` · remote
 - **[ai.agenttrust/mcp](https://www.revuo.ai/category/mcp-servers/agenttrust)** — Trust infrastructure for AI agents. Check an AI agent or endpoint before invocation using reliability monitoring, endpoint verification, reputation signals, and a machine-readable trustDecision. Includes a read-only trust check by URL with no AgentTrust API key required. · `5 tools` · remote
-- **[YOKATLAS MCP](https://www.revuo.ai/category/mcp-servers/emirks)** — Provide access to Turkish higher education data through a standardized protocol. Enable seamless integration of university and education-related information into applications. Facilitate data retrieval and interaction using the Model Context Protocol. · `5 tools` · remote
 - **[DuckDuckGo & Felo AI Search](https://www.revuo.ai/category/mcp-servers/oevortex)** — Provide fast, privacy-friendly web and AI-powered search capabilities with integrated content and metadata extraction. Enhance your AI assistants by enabling comprehensive web scraping without requiring API keys. Optimize performance with caching and secure usage through rate limiting and user agent rotation. · `4 tools` · remote
 - **[Context7](https://www.revuo.ai/category/mcp-servers/upstash)** — Provide up-to-date, version-specific code documentation and examples directly into your prompts to enhance coding accuracy and reduce hallucinated APIs. Seamlessly integrate with various MCP clients to fetch the latest library docs and improve your AI coding assistant's effectiveness. Simplify your development workflow by embedding real-time, reliable code context without switching tabs. · `2 tools` · remote
 - **[Lotus Wisdom](https://www.revuo.ai/category/mcp-servers/linxule)** — Lotus Wisdom is a contemplative reasoning tool inspired by the Lotus Sutra. It guides AI through structured wisdom journeys for complex problems where logic alone isn't enough. Flow through wisdom domains (skillful means, non-dual recognition, meta-cognitive), take meditative pauses, and track your path across perspectives. Start with tag='begin' to receive the full framework, then continue with tags like open, examine, integrate, and express. The tool signals when insight is ready to be spoken in your own voice. Best for multi-perspective problems, contradictions needing integration, and questions holding their own wisdom. · `2 tools` · remote
@@ -84,6 +78,7 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[ai.klavis/strata](https://www.revuo.ai/category/mcp-servers/klavis-ai)** — MCP server for progressive tool usage at any scale (see https://klavis.ai) · remote
 - **[ai.kubit/mcp](https://www.revuo.ai/category/mcp-servers/kubit-ai)** — Bring Kubit into your AI workflow — query your warehouse with natural language · remote
 - **[ai.ludo/game-assets](https://www.revuo.ai/category/mcp-servers/ludo-ai)** — Generate game assets with AI: sprites, animations, 3D models with rigging, video, music, SFX, voices · remote
+- **[ai.mcpanalytics/analytics](https://www.revuo.ai/category/mcp-servers/embeddedlayers)** — A statistical analyst in your AI chat: bring data and a question, get a citable, re-runnable report. · remote
 - **[ai.mcpcap/mcpcap](https://www.revuo.ai/category/mcp-servers/mcpcap)** — An MCP server for analyzing PCAP files.
 - **[ai.smithery/222wcnm-bilistalkermcp](https://www.revuo.ai/category/mcp-servers/222wcnm)** — Track Bilibili creators and get the latest updates on videos, dynamics, and articles. Fetch user p… · remote
 - **[ai.smithery/BigVik193-reddit-ads](https://www.revuo.ai/category/mcp-servers/bigvik193)** — Manage Reddit advertising across accounts, campaigns, ad groups, posts, and ads. List accounts, fu… · remote
@@ -102,10 +97,8 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 ## B2B SaaS Directories
 
 - **[NewsBlur](https://www.revuo.ai/category/b2b-saas-directories/newsblur)** — A personal news reader that brings people together to talk about the world. · `18 tools` · remote · ✓ verified
-- **[Revuo](https://www.revuo.ai/category/b2b-saas-directories/revuo)** — AI-powered software directory. Find, compare, and choose the best software with curated reviews and feature comparisons. · `14 tools` · remote · ✓ verified
+- **[Revuo](https://www.revuo.ai/category/b2b-saas-directories/revuo)** — AI-powered software directory. Find, compare, and choose the best software with curated reviews and feature comparisons. · `15 tools` · remote · ✓ verified
 - **[Hashnode](https://www.revuo.ai/category/b2b-saas-directories/hashnode)** — Write to think. Publish to connect. · `48 tools` · remote
-- **[Smithery](https://www.revuo.ai/category/b2b-saas-directories/smithery)** — Connect agents to MCPs in minutes · `46 tools` · remote
-- **[AlternativeTo](https://www.revuo.ai/category/b2b-saas-directories/alternativeto)** — Crowdsourced software recommendations · `23 tools` · remote
 - **[WordPress](https://www.revuo.ai/category/b2b-saas-directories/wordpress)** — The open source publishing platform of choice for millions of websites worldwide. · `20 tools` · remote
 - **[Hacker News](https://www.revuo.ai/category/b2b-saas-directories/hacker-news)** — A community for sharing and discussing technology, startups, and intellectually curious topics. · `4 tools` · remote
 - **[Capterra](https://www.revuo.ai/category/b2b-saas-directories/capterra)** — Find the right software · remote
@@ -113,75 +106,76 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[Feedly](https://www.revuo.ai/category/b2b-saas-directories/feedly)** — The fastest way to track emerging threats with AI
 - **[FreshRSS](https://www.revuo.ai/category/b2b-saas-directories/freshrss)** — A free, self-hostable feed aggregator.
 - **[GetApp](https://www.revuo.ai/category/b2b-saas-directories/getapp)** — Where business leaders find software · remote
+- **[Instapaper](https://www.revuo.ai/category/b2b-saas-directories/instapaper)** — Save anything. Read anywhere. · remote
+- **[Linkwarden](https://www.revuo.ai/category/b2b-saas-directories/linkwarden)** — Bookmarks, Evolved.
 - **[Lobsters](https://www.revuo.ai/category/b2b-saas-directories/lobsters)** — A computing-focused community for sharing links and discussing software, systems, and computer science.
+- **[Matter](https://www.revuo.ai/category/b2b-saas-directories/matter)** — Save. Read. Grow. · remote
+- **[Smithery](https://www.revuo.ai/category/b2b-saas-directories/smithery)** — Connect agents to MCPs in minutes · remote
 - **[SourceForge](https://www.revuo.ai/category/b2b-saas-directories/sourceforge)** — The complete software platform for software discovery, reviews, comparisons, and downloads.
 - **[Uneed](https://www.revuo.ai/category/b2b-saas-directories/uneed)** — Launch. Get seen. Grow. · remote
+- **[wallabag](https://www.revuo.ai/category/b2b-saas-directories/wallabag)** — Save web articles and read them later, your way.
 - **[Wellfound](https://www.revuo.ai/category/b2b-saas-directories/wellfound)** — Where great companies meet great people. · remote
-
-## Headerhunter CRM Software
-
-- **[Clockwork Recruiting](https://www.revuo.ai/category/headerhunter-crm-software/clockwork-recruiting)** — Software for retained executive search, done right. · `81 tools` · remote
-- **[Recruit CRM](https://www.revuo.ai/category/headerhunter-crm-software/recruit-crm)** — Most intuitive AI-first recruiting software · `81 tools` · remote
-- **[Recruiterflow](https://www.revuo.ai/category/headerhunter-crm-software/recruiterflow)** — AI-native intelligence. Enterprise-grade depth. · `81 tools` · remote
-- **[Zoho Recruit](https://www.revuo.ai/category/headerhunter-crm-software/zoho-recruit)** — All-in-one recruitment software for HR teams and staffing agencies. · `81 tools` · remote
-- **[Paylocity](https://www.revuo.ai/category/headerhunter-crm-software/paylocity)** — Unify HR, Finance, & IT \| HR & Payroll Simplified. · `6 tools` · remote
-- **[Lever](https://www.revuo.ai/category/headerhunter-crm-software/lever)** — AI-Powered Hiring Platform · `5 tools` · remote
-- **[Workday](https://www.revuo.ai/category/headerhunter-crm-software/workday)** — The Enterprise AI Platform for HR, Finance, and IT · `3 tools` · remote
-- **[ADP](https://www.revuo.ai/category/headerhunter-crm-software/adp)** — Payroll, HR and Tax Services \| Experience better HR and payroll
-- **[Ashby](https://www.revuo.ai/category/headerhunter-crm-software/ashby)** — All-in-one Recruiting Software for Ambitious Teams · `5 tools` · remote
-- **[Greenhouse](https://www.revuo.ai/category/headerhunter-crm-software/greenhouse)** — The only hiring platform you’ll ever need · remote
-- **[hunter](https://www.revuo.ai/category/headerhunter-crm-software/hunter-software)** — Recruiting-Software für Personalberater & Recruiter · remote
-- **[Personio](https://www.revuo.ai/category/headerhunter-crm-software/personio)** — Core HR, Talent und Lohnabrechnung – in einer KI-gestützten Plattform, die mit Ihnen wächst. · remote
-- **[Rippling](https://www.revuo.ai/category/headerhunter-crm-software/rippling)** — AI that knows your company, and acts like it · remote
 
 ## Billing & Invoicing
 
 - **[Monego](https://www.revuo.ai/category/billing-invoicing/monego)** — E‑Rechnungspflicht 2027 / 2028: einfach erfüllt. Ab 89 € pro Jahr. · `12 tools` · remote · ✓ verified
-- **[Mercury](https://www.revuo.ai/category/billing-invoicing/mercury)** — Radically different banking for startups and scaling companies · `30 tools` · remote
-- **[PandaDoc](https://www.revuo.ai/category/billing-invoicing/pandadoc)** — Create, Approve, Track & eSign Docs 40% Faster · `22 tools` · remote
-- **[Wave](https://www.revuo.ai/category/billing-invoicing/wave)** — Small business software for easy accounting, invoicing, payments, and payroll. · `19 tools` · remote
 - **[FreshBooks](https://www.revuo.ai/category/billing-invoicing/freshbooks)** — Invoice and Accounting Software for Small Businesses · `6 tools` · remote
 - **[QuickBooks](https://www.revuo.ai/category/billing-invoicing/quickbooks)** — Smart Tools. Better Business. · `6 tools` · remote
 - **[Billomat](https://www.revuo.ai/category/billing-invoicing/billomat)** — Automatisiere Deine Rechnungsprozesse · remote
 - **[DocuSign](https://www.revuo.ai/category/billing-invoicing/docusign)** — AI-powered agreement management and electronic signatures · remote
+- **[Mercury](https://www.revuo.ai/category/billing-invoicing/mercury)** — Radically different banking for startups and scaling companies · remote
+- **[PandaDoc](https://www.revuo.ai/category/billing-invoicing/pandadoc)** — Create, Approve, Track & eSign Docs 40% Faster · remote
 - **[Sage](https://www.revuo.ai/category/billing-invoicing/sage)** — Helping business flow with accounting, ERP, payroll and HR software for SMBs · `5 tools`
 - **[sevdesk](https://www.revuo.ai/category/billing-invoicing/sevdesk)** — All-in-one digital accounting software for freelancers and small businesses in Germany · remote
 - **[signNow](https://www.revuo.ai/category/billing-invoicing/signnow)** — Electronic signature and document workflow automation for organizations of all sizes.
 - **[SignWell](https://www.revuo.ai/category/billing-invoicing/signwell)** — Simple, affordable electronic signatures for businesses.
+- **[Wave](https://www.revuo.ai/category/billing-invoicing/wave)** — Small business software for easy accounting, invoicing, payments, and payroll. · remote
 
-## SSO Auth Bridges
+## Headhunter CRM Software
 
-- **[WorkOS](https://www.revuo.ai/category/sso-auth-bridges/workos)** — Your app, Enterprise Ready. · `127 tools` · remote · ✓ verified
-- **[Supabase Auth](https://www.revuo.ai/category/sso-auth-bridges/supabase-auth)** — Built-in user management · `29 tools` · remote · ✓ verified
-- **[Microsoft Entra ID](https://www.revuo.ai/category/sso-auth-bridges/microsoft-entra-id)** — Prevent identity attacks and secure access to apps and resources. · `3 tools` · remote · ✓ verified
-- **[Clerk](https://www.revuo.ai/category/sso-auth-bridges/clerk)** — More than authentication, Complete User Management · `2 tools` · remote · ✓ verified
-- **[Keycloak](https://www.revuo.ai/category/sso-auth-bridges/keycloak)** — Open source identity and access management solution for single sign-on and authentication. · `128 tools` · remote
-- **[Skycloak](https://www.revuo.ai/category/sso-auth-bridges/skycloak)** — Managed identity for your apps, without the auth infrastructure. · `128 tools` · remote
-- **[Ping Identity](https://www.revuo.ai/category/sso-auth-bridges/ping-identity)** — Identity Security for the Digital Enterprise · `35 tools` · remote
-- **[Auth0](https://www.revuo.ai/category/sso-auth-bridges/auth0)** — Secure AI agents, humans, and whatever comes next · `6 tools` · remote
-- **[FusionAuth](https://www.revuo.ai/category/sso-auth-bridges/fusionauth)** — Identity Without Constraints · `6 tools` · remote
-- **[Kinde](https://www.revuo.ai/category/sso-auth-bridges/kinde)** — Modern auth and billing for engineers. The fully integrated developer platform. · remote
-- **[Okta](https://www.revuo.ai/category/sso-auth-bridges/okta)** — Secure Identity for Employees, Customers, and AI
-- **[OneLogin](https://www.revuo.ai/category/sso-auth-bridges/onelogin)** — Access without friction. Security without compromise.
+- **[Clockwork Recruiting](https://www.revuo.ai/category/headhunter-crm-software/clockwork-recruiting)** — Software for retained executive search, done right. · `81 tools` · remote
+- **[Recruit CRM](https://www.revuo.ai/category/headhunter-crm-software/recruit-crm)** — Most intuitive AI-first recruiting software · `81 tools` · remote
+- **[Recruiterflow](https://www.revuo.ai/category/headhunter-crm-software/recruiterflow)** — AI-native intelligence. Enterprise-grade depth. · `81 tools` · remote
+- **[Zoho Recruit](https://www.revuo.ai/category/headhunter-crm-software/zoho-recruit)** — All-in-one recruitment software for HR teams and staffing agencies. · `81 tools` · remote
+- **[ADP](https://www.revuo.ai/category/headhunter-crm-software/adp)** — Payroll, HR and Tax Services \| Experience better HR and payroll · remote
+- **[Ashby](https://www.revuo.ai/category/headhunter-crm-software/ashby)** — All-in-one Recruiting Software for Ambitious Teams · remote
+- **[Greenhouse](https://www.revuo.ai/category/headhunter-crm-software/greenhouse)** — The only hiring platform you’ll ever need · remote
+- **[hunter](https://www.revuo.ai/category/headhunter-crm-software/hunter-software)** — Recruiting-Software für Personalberater & Recruiter · remote
+- **[Lever](https://www.revuo.ai/category/headhunter-crm-software/lever)** — AI-Powered Hiring Platform
+- **[Personio](https://www.revuo.ai/category/headhunter-crm-software/personio)** — Core HR, Talent und Lohnabrechnung – in einer KI-gestützten Plattform, die mit Ihnen wächst. · remote
+- **[Rippling](https://www.revuo.ai/category/headhunter-crm-software/rippling)** — AI that knows your company, and acts like it · remote
+- **[Workday](https://www.revuo.ai/category/headhunter-crm-software/workday)** — The Enterprise AI Platform for HR, Finance, and IT · remote
 
 ## Coding Agent Remotes
 
-- **[Vercel Sandbox](https://www.revuo.ai/category/coding-agent-remotes/vercel-sandbox)** — Run agent-generated and untrusted code in isolated Linux microVMs. · `12 tools` · remote · ✓ verified
 - **[Hugging Face Inference Endpoints](https://www.revuo.ai/category/coding-agent-remotes/hugging-face-inference-endpoints)** — Easily deploy your AI models to production on a fully managed platform. · `8 tools` · remote · ✓ verified
 - **[NetBird](https://www.revuo.ai/category/coding-agent-remotes/netbird)** — The Only Secure Access Platform You’ll Ever Need. · `328 tools` · remote
-- **[Runpod](https://www.revuo.ai/category/coding-agent-remotes/runpod)** — AI cloud infrastructure for experimenting, training, fine-tuning, deploying, and scaling GPU workloads. · `26 tools` · remote
 - **[Omnara](https://www.revuo.ai/category/coding-agent-remotes/omnara)** — Mobile & Voice Interface for Claude Code & Codex · `22 tools` · remote
 - **[Cerebrium](https://www.revuo.ai/category/coding-agent-remotes/cerebrium)** — Real-time AI infrastructure that scales with you. · `2 tools` · remote
 - **[Aider](https://www.revuo.ai/category/coding-agent-remotes/aider)** — AI Pair Programming in Your Terminal
 - **[DeepInfra](https://www.revuo.ai/category/coding-agent-remotes/deepinfra)** — AI inference cloud for open-source models with developer-friendly APIs, private deployments, and GPU infrastructure. · remote
 - **[Modal](https://www.revuo.ai/category/coding-agent-remotes/modal)** — AI infrastructure that developers love · remote
 - **[Northflank](https://www.revuo.ai/category/coding-agent-remotes/northflank)** — The runtime platform for AI-native companies. · remote
+- **[Runpod](https://www.revuo.ai/category/coding-agent-remotes/runpod)** — AI cloud infrastructure for experimenting, training, fine-tuning, deploying, and scaling GPU workloads.
 - **[Tailscale](https://www.revuo.ai/category/coding-agent-remotes/tailscale)** — The best secure connectivity platform for the AI era.
+
+## SSO Auth Bridges
+
+- **[WorkOS](https://www.revuo.ai/category/sso-auth-bridges/workos)** — Your app, Enterprise Ready. · `127 tools` · remote · ✓ verified
+- **[Supabase Auth](https://www.revuo.ai/category/sso-auth-bridges/supabase-auth)** — Built-in user management · `29 tools` · remote · ✓ verified
+- **[Clerk](https://www.revuo.ai/category/sso-auth-bridges/clerk)** — More than authentication, Complete User Management · `2 tools` · remote · ✓ verified
+- **[Skycloak](https://www.revuo.ai/category/sso-auth-bridges/skycloak)** — Managed identity for your apps, without the auth infrastructure. · `128 tools` · remote
+- **[Auth0](https://www.revuo.ai/category/sso-auth-bridges/auth0)** — Secure AI agents, humans, and whatever comes next · `6 tools` · remote
+- **[FusionAuth](https://www.revuo.ai/category/sso-auth-bridges/fusionauth)** — Identity Without Constraints · `6 tools` · remote
+- **[Keycloak](https://www.revuo.ai/category/sso-auth-bridges/keycloak)** — Open source identity and access management solution for single sign-on and authentication.
+- **[Kinde](https://www.revuo.ai/category/sso-auth-bridges/kinde)** — Modern auth and billing for engineers. The fully integrated developer platform. · remote
+- **[Okta](https://www.revuo.ai/category/sso-auth-bridges/okta)** — Secure Identity for Employees, Customers, and AI
+- **[OneLogin](https://www.revuo.ai/category/sso-auth-bridges/onelogin)** — Access without friction. Security without compromise.
 
 ## AEO/GEO/LLM Monitoring
 
 - **[Ahrefs](https://www.revuo.ai/category/aeo-geo-llm-monitoring/ahrefs)** — AI Marketing Platform Powered by Big Data · `108 tools` · remote · ✓ verified
-- **[BrandKarma](https://www.revuo.ai/category/aeo-geo-llm-monitoring/brandkarma)** — AI Visibility and SEO for e-Commerce · `71 tools` · remote · ✓ verified
+- **[BrandKarma](https://www.revuo.ai/category/aeo-geo-llm-monitoring/brandkarma)** — AI Visibility and SEO for e-Commerce · `74 tools` · remote · ✓ verified
 - **[MentionBird](https://www.revuo.ai/category/aeo-geo-llm-monitoring/mentionbird)** — Win the customers who ask AI what to buy. · `55 tools` · remote
 - **[Peec AI](https://www.revuo.ai/category/aeo-geo-llm-monitoring/peec-ai)** — AI Search Analytics for Marketing Teams · `11 tools` · remote
 - **[RankZap](https://www.revuo.ai/category/aeo-geo-llm-monitoring/rankzap-seo)** — SEO audits, keyword research, AI article drafts and client reports. · `9 tools` · remote
@@ -189,17 +183,6 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[Profound](https://www.revuo.ai/category/aeo-geo-llm-monitoring/profound)** — Optimize Your Brand's Visibility in AI Search · `2 tools` · remote
 - **[Semrush](https://www.revuo.ai/category/aeo-geo-llm-monitoring/semrush)** — Data-Driven Marketing Tools to Grow Your Business · remote
 - **[Serpstat](https://www.revuo.ai/category/aeo-geo-llm-monitoring/serpstat)** — Speed up search marketing goals achievement. · remote
-
-## OpenClaw Hosting Services
-
-- **[xCloud](https://www.revuo.ai/category/openclaw-hosting-services/xcloud)** — Next-Gen Managed Hosting & Server Management for WordPress, Laravel & PHP Applications · `78 tools` · remote
-- **[Hostinger OpenClaw VPS](https://www.revuo.ai/category/openclaw-hosting-services/hostinger-openclaw-vps)** — Personal AI assistant with multi-channel messaging support (formerly Moltbot/Clawdbot) · `17 tools` · remote
-- **[OpenClaw](https://www.revuo.ai/category/openclaw-hosting-services/openclaw)** — The AI that actually does things. · `12 tools` · remote
-- **[Railway](https://www.revuo.ai/category/openclaw-hosting-services/railway)** — Ship software peacefully with the all-in-one intelligent cloud provider · `8 tools` · remote
-- **[Heroku](https://www.revuo.ai/category/openclaw-hosting-services/heroku)** — The Cloud Application Platform for Developers
-- **[LangChain](https://www.revuo.ai/category/openclaw-hosting-services/langchain)** — Observe, Evaluate, and Deploy Reliable AI Agents · `12 tools` · remote
-- **[MyClaw](https://www.revuo.ai/category/openclaw-hosting-services/myclaw)** — Managed cloud hosting for OpenClaw & Clawdbot — your personal AI assistant, always on, no setup needed. · remote
-- **[Render](https://www.revuo.ai/category/openclaw-hosting-services/render)** — Migrate apps from Heroku with near-zero downtime. · `39 tools` · remote
 
 ## AI Agent Orchestration
 
@@ -209,27 +192,47 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[AutoGen](https://www.revuo.ai/category/ai-agent-orchestration/autogen)** — A framework for building AI agents and applications · remote
 - **[Gumroad](https://www.revuo.ai/category/ai-agent-orchestration/gumroad)** — Go from 0 to $1 · remote
 - **[Ko-fi](https://www.revuo.ai/category/ai-agent-orchestration/ko-fi)** — Love what you do and make money too. · remote
-- **[Make](https://www.revuo.ai/category/ai-agent-orchestration/make)** — The platform to build and manage all your AI agents and automations · `86 tools`
+- **[Make](https://www.revuo.ai/category/ai-agent-orchestration/make)** — The platform to build and manage all your AI agents and automations · remote
+- **[Sellfy](https://www.revuo.ai/category/ai-agent-orchestration/sellfy)** — The online store builder made for creators. · remote
+
+## OpenClaw Hosting Services
+
+- **[xCloud](https://www.revuo.ai/category/openclaw-hosting-services/xcloud)** — Next-Gen Managed Hosting & Server Management for WordPress, Laravel & PHP Applications · `78 tools` · remote
+- **[Hostinger OpenClaw VPS](https://www.revuo.ai/category/openclaw-hosting-services/hostinger-openclaw-vps)** — Personal AI assistant with multi-channel messaging support (formerly Moltbot/Clawdbot) · `17 tools` · remote
+- **[OpenClaw](https://www.revuo.ai/category/openclaw-hosting-services/openclaw)** — The AI that actually does things. · `12 tools` · remote
+- **[Heroku](https://www.revuo.ai/category/openclaw-hosting-services/heroku)** — The Cloud Application Platform for Developers
+- **[LangChain](https://www.revuo.ai/category/openclaw-hosting-services/langchain)** — Observe, Evaluate, and Deploy Reliable AI Agents · remote
+- **[MyClaw](https://www.revuo.ai/category/openclaw-hosting-services/myclaw)** — Managed cloud hosting for OpenClaw & Clawdbot — your personal AI assistant, always on, no setup needed. · remote
+- **[Railway](https://www.revuo.ai/category/openclaw-hosting-services/railway)** — Ship software peacefully with the all-in-one intelligent cloud provider · remote
+- **[Render](https://www.revuo.ai/category/openclaw-hosting-services/render)** — Migrate apps from Heroku with near-zero downtime. · `39 tools` · remote
+
+## Cloud & Infrastructure
+
+- **[Checkly](https://www.revuo.ai/category/mcp-cloud-infra/checkly)** — Application Monitoring Powered by Playwright & OTEL · remote
+- **[Datadog](https://www.revuo.ai/category/mcp-cloud-infra/datadog)** — Cloud Monitoring as a Service \| AI-Powered Observability and Security
+- **[Dynatrace](https://www.revuo.ai/category/mcp-cloud-infra/dynatrace)** — Observability built for the age of AI · remote
+- **[Grafana](https://www.revuo.ai/category/mcp-cloud-infra/grafana)** — The open and composable observability platform.
+- **[LogicMonitor](https://www.revuo.ai/category/mcp-cloud-infra/logicmonitor)** — The AI platform for CIOs leading Autonomous IT
+- **[OVHcloud](https://www.revuo.ai/category/mcp-cloud-infra/ovhcloud)** — European cloud provider delivering high-performance bare metal, VPS, and public cloud solutions with data sovereignty. · remote
+- **[Scaleway](https://www.revuo.ai/category/mcp-cloud-infra/scaleway)** — European Cloud & AI.
 
 ## AI Software Delivery (AI-SDLC)
 
-- **[Claude](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/claude)** — The AI for problem solvers — your thinking partner · `9 tools` · remote
-- **[Replit](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/replit)** — Build apps and sites with AI · `9 tools` · remote
-- **[OpenHands](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/openhands)** — The open platform for AI coding agents that execute real engineering work · `5 tools` · remote
-- **[Devin](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/devin-ai)** — The AI Software Engineer · `3 tools` · remote
 - **[Devin](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/devin)** — The first autonomous AI software engineer · `3 tools` · remote
+- **[Claude](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/claude)** — The AI for problem solvers — your thinking partner · remote
 - **[Continue](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/continue)** — Open-source AI coding agent for VS Code, JetBrains, and more. · remote
-- **[Cursor](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/cursor)** — AI coding agent · `5 tools`
+- **[Cursor](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/cursor)** — AI coding agent
+- **[Devin](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/devin-ai)** — The AI Software Engineer
+- **[Replit](https://www.revuo.ai/category/ai-software-delivery-ai-sdlc/replit)** — Build apps and sites with AI · remote
 
-## Tender Management
+## Finance & Payments
 
-- **[Tender Radar](https://www.revuo.ai/category/tender-management/tender-radar)** — Find government contracts that match. · `68 tools` · remote · ✓ verified
-- **[Responsive](https://www.revuo.ai/category/tender-management/responsive)** — AI-powered RFP software; Fast, trusted answers that win deals · `5 tools` · remote
-- **[RocketDocs](https://www.revuo.ai/category/tender-management/rocketdocs)** — Response management platform for regulated industries with private AI. · `1 tool` · remote
-- **[Brainial](https://www.revuo.ai/category/tender-management/brainial)** — AI-native platform for bid and tender management · remote
-- **[GovTribe](https://www.revuo.ai/category/tender-management/govtribe)** — Government Contracting Intelligence Platform · remote
-- **[Minerva](https://www.revuo.ai/category/tender-management/minerva)** — Discover & win public tenders with AI.
-- **[TenderSignal](https://www.revuo.ai/category/tender-management/tendersignal)** — Find UK tenders first and win more public contracts. · remote
+- **[Stripe Atlas](https://www.revuo.ai/category/mcp-finance/stripe-atlas)** — Start your company in a few clicks. Bank, fundraise, and charge customers immediately after incorporating. · `18 tools` · remote · ✓ verified
+- **[Brex](https://www.revuo.ai/category/mcp-finance/brex)** — The Modern Finance Software Platform \| Spend Smarter · remote
+- **[Coupa](https://www.revuo.ai/category/mcp-finance/coupa)** — One unified AI platform for finance, procurement, and supply chain · remote
+- **[Expensify](https://www.revuo.ai/category/mcp-finance/expensify)** — The easiest way to do your expenses. · remote
+- **[Lovie](https://www.revuo.ai/category/mcp-finance/lovie)** — Agent-Native Banking for AI-First Companies · remote
+- **[Ramp](https://www.revuo.ai/category/mcp-finance/ramp)** — All-in-one spend management platform with corporate cards, expenses, AP, and AI automation
 
 ## AI Blog Writer
 
@@ -239,21 +242,13 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[Rytr](https://www.revuo.ai/category/ai-blog-writer/rytr)** — AI writing assistant for creating original marketing, business, and everyday content. · remote
 - **[WRITER](https://www.revuo.ai/category/ai-blog-writer/writer)** — The enterprise AI platform for agentic work. · `10 tools` · remote
 
-## Cloud & Infrastructure
+## Tender Management
 
-- **[Datadog](https://www.revuo.ai/category/mcp-cloud-infra/datadog)** — Cloud Monitoring as a Service \| AI-Powered Observability and Security · `26 tools` · remote · ✓ verified
-- **[Checkly](https://www.revuo.ai/category/mcp-cloud-infra/checkly)** — Application Monitoring Powered by Playwright & OTEL · remote
-- **[Dynatrace](https://www.revuo.ai/category/mcp-cloud-infra/dynatrace)** — Observability built for the age of AI · remote
-- **[LogicMonitor](https://www.revuo.ai/category/mcp-cloud-infra/logicmonitor)** — The AI platform for CIOs leading Autonomous IT
-- **[Scaleway](https://www.revuo.ai/category/mcp-cloud-infra/scaleway)** — European Cloud & AI.
-
-## Finance & Payments
-
-- **[Stripe Atlas](https://www.revuo.ai/category/mcp-finance/stripe-atlas)** — Start your company in a few clicks. Bank, fundraise, and charge customers immediately after incorporating. · `18 tools` · remote · ✓ verified
-- **[Coupa](https://www.revuo.ai/category/mcp-finance/coupa)** — One unified AI platform for finance, procurement, and supply chain · `3 tools` · remote
-- **[Brex](https://www.revuo.ai/category/mcp-finance/brex)** — The Modern Finance Software Platform \| Spend Smarter · remote
-- **[Lovie](https://www.revuo.ai/category/mcp-finance/lovie)** — Agent-Native Banking for AI-First Companies · remote
-- **[Ramp](https://www.revuo.ai/category/mcp-finance/ramp)** — All-in-one spend management platform with corporate cards, expenses, AP, and AI automation
+- **[Responsive](https://www.revuo.ai/category/tender-management/responsive)** — AI-powered RFP software; Fast, trusted answers that win deals · `5 tools` · remote
+- **[Brainial](https://www.revuo.ai/category/tender-management/brainial)** — AI-native platform for bid and tender management · remote
+- **[GovTribe](https://www.revuo.ai/category/tender-management/govtribe)** — Government Contracting Intelligence Platform · remote
+- **[Minerva](https://www.revuo.ai/category/tender-management/minerva)** — Discover & win public tenders with AI.
+- **[TenderSignal](https://www.revuo.ai/category/tender-management/tendersignal)** — Find UK tenders first and win more public contracts. · remote
 
 ## AI Photo and Video
 
@@ -261,17 +256,17 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[Aragon](https://www.revuo.ai/category/ai-photo-and-video/aragon)** — The Leading AI Headshot Generator
 - **[PhotoAI](https://www.revuo.ai/category/ai-photo-and-video/photoai)** — #1 AI Photographer; Fire your photographer; Take stunning photos of people with the first AI Photographer! · remote
 
-## Communication & Collaboration
+## Employee Experience
 
-- **[Opsgenie](https://www.revuo.ai/category/mcp-communication/opsgenie)** — Powerful alerting and on-call management for always-on services. · `8 tools` · remote
-- **[PagerDuty](https://www.revuo.ai/category/mcp-communication/pagerduty)** — Next-level Incident Management powered by AI
-- **[Rootly](https://www.revuo.ai/category/mcp-communication/rootly)** — AI-powered incident management and on-call operations for modern engineering teams.
+- **[BambooHR](https://www.revuo.ai/category/employee-experience/bamboohr)** — The Complete HR Software for People, Payroll & Benefits
+- **[Lattice](https://www.revuo.ai/category/employee-experience/lattice)** — The HR platform that people love
+- **[Paychex](https://www.revuo.ai/category/employee-experience/paychex)** — Payroll & HR Solutions · remote
 
 ## Security & Auth
 
-- **[UptimeRobot](https://www.revuo.ai/category/mcp-security/uptimerobot)** — Catch downtime before your users do. · `13 tools` · remote
 - **[Palisade](https://www.revuo.ai/category/mcp-security/palisade-email)** — AI-First DMARC Agent for IT Teams and MSPs. · remote
 - **[StatusCake](https://www.revuo.ai/category/mcp-security/statuscake)** — Uptime monitoring that keeps your website online · remote
+- **[UptimeRobot](https://www.revuo.ai/category/mcp-security/uptimerobot)** — Catch downtime before your users do. · remote
 
 ## Uncategorized
 
@@ -279,24 +274,24 @@ A curated, always-current list of **B2B SaaS products that expose an agent-calla
 - **[Contabo](https://www.revuo.ai/category/undefined/contabo)** — Cloud VPS & Dedicated Servers for a Price You'll Love · remote
 - **[Similarweb](https://www.revuo.ai/category/undefined/similarweb)** — The future of market intelligence is here. Meet AI Studio — your AI-powered Similarweb expert · remote
 
+## Communication & Collaboration
+
+- **[PagerDuty](https://www.revuo.ai/category/mcp-communication/pagerduty)** — Next-level Incident Management powered by AI
+- **[Rootly](https://www.revuo.ai/category/mcp-communication/rootly)** — AI-powered incident management and on-call operations for modern engineering teams.
+
 ## Email Authentication Platform
 
 - **[Red Sift](https://www.revuo.ai/category/email-authentication-platform/red-sift)** — Creating a Fundamentally Safer Internet with Proactive Security · `3 tools` · remote
 - **[PowerDMARC](https://www.revuo.ai/category/email-authentication-platform/powerdmarc)** — Stop Email Spoofing, Increase Deliverability, Protect Domain Reputation. · `27 tools` · remote
-
-## Employee Experience
-
-- **[BambooHR](https://www.revuo.ai/category/employee-experience/bamboohr)** — The Complete HR Software for People, Payroll & Benefits
-- **[Lattice](https://www.revuo.ai/category/employee-experience/lattice)** — The HR platform that people love
 
 ## PIM/PXM Software
 
 - **[FacetFlux](https://www.revuo.ai/category/pim-software/facetflux)** — AI product data enrichment for industrial suppliers · `44 tools` · remote · ✓ verified
 - **[Optivise](https://www.revuo.ai/category/pim-software/optivise)** — The fastest way to list and sell on Mirakl Marketplaces · `2 tools` · remote · ✓ verified
 
-## Productivity & Business
+## Web & Search
 
-- **[QorusDocs](https://www.revuo.ai/category/mcp-productivity/qorusdocs)** — From Business Case to Proposal, Powered by AI, Built to Win. · `1 tool` · remote
+- **[Firecrawl](https://www.revuo.ai/category/mcp-web-search/firecrawl)** — Give your AI agents web data and beyond.
 
 ---
 
